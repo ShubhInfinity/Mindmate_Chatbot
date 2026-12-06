@@ -1,0 +1,14 @@
+{
+  "folders": [
+    {
+      "name": "MindMate (HCL Project)",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder}/backend/.venv/Scripts/python.exe",
+    "terminal.integrated.env.windows": {
+      "PATH": "${env:LOCALAPPDATA}\\Programs\\nodejs;${env:PATH}"
+    }
+  }
+}
